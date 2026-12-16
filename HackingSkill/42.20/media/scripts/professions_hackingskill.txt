@@ -1,0 +1,11 @@
+module HackingSkill
+{
+    character_profession_definition hackingskill:securitysystemstechnician
+    {
+        CharacterProfession     = hackingskill:securitysystemstechnician,
+        Cost                    = 5,
+        UIName                  = UI_profession_SecuritySystemsTechnician,
+        IconPathName            = profession_security_systems_technician,
+        XPBoosts                = Hacking=1;Electricity=1,
+    }
+}

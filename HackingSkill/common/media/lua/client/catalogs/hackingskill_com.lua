@@ -38,6 +38,11 @@ return {
             name = "Base.HackerHoodieUp",
             price = 34,
             description = getText("UI_HackingSkill_ItemDescription_HackerHoodieUp"),
+        },
+        {
+            name = "Base.Hat_TinFoilHat",
+            price = 5,
+            description = getText("UI_MailOrderCatalogs_ItemDescription_Hat_TinFoilHat"),
         }
     }
 }

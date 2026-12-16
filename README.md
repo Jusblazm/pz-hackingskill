@@ -50,8 +50,8 @@ HackingSkill_API.isBlockedByTinFoilHatTrait(player) -> boolean
 ```
 
 ### Optional Support
-You don't need to declare this as a dependency.
-Wrap your calls to check if the skill is present, to keep compatibility for players without Hacking Skill:
+You don't need to declare Hacking Skill as a dependency.
+Wrap your API calls to check if Hacking Skill is present, to keep compatibility for players without the mod:
 ``` lua
  -- Safely grant 10 XP if Hacking Skill is installed.
 if HackingSkill_API and Perks.Hacking then
@@ -60,49 +60,53 @@ end
 ```
 
 ### Announce you support Hacking Skill!
-> This mod optionally supports the "Hacking Skill" mod. If Hacking Skill is installed, players can gain Hacking XP through relevant actions.
+> This mod includes optional support for Hacking Skill. When installed, players can earn Hacking XP through relevant actions. Hacking Skill is not required to use this mod.
 
-On steam you can replace "Hacking Skill" with `[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3539339798]Hacking Skill[/url]` to provide a quick link.
+For Steam Workshop descriptions, you can replace "Hacking Skill" with `[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3539339798]Hacking Skill[/url]` to provide a quick link.
 
 ## 🌐 Translation Progress
 <!-- AUTO-GENERATED-TABLE:START -->
 | Language                | Progress      | Completed | Status        |
 |-------------------------|---------------|-----------|---------------|
-| 🇺🇸 English              | ██████████ 100% | 62/62     | ✅ Done      |
-| 🇦🇷 Argentina            | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🏴 Catalan             | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇹🇼 Traditional Chinese  | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇨🇳 Simplified Chinese   | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇨🇿 Czech                | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇩🇰 Danish               | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇩🇪 German               | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇪🇸 Spanish              | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇫🇮 Finnish              | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇫🇷 French               | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇭🇺 Hungarian            | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇮🇩 Indonesian           | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇮🇹 Italian              | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇯🇵 Japanese             | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇰🇷 Korean               | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇳🇱 Dutch                | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇳🇴 Norwegian            | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇵🇭 Filipino             | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇵🇱 Polish               | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇵🇹 Portuguese           | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇧🇷 Brazilian Portuguese | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇷🇴 Romanian             | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇷🇺 Russian              | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇹🇭 Thai                 | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇹🇷 Turkish              | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇺🇦 Ukrainian            | █████████░ 87% | 54/62     | 🔃 In Progress |
+| 🇺🇸 English              | ██████████ 100% | 71/71     | ✅ Done      |
+| 🇦🇷 Argentina            | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🏴 Catalan             | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇹🇼 Traditional Chinese  | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇨🇳 Simplified Chinese   | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇨🇿 Czech                | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇩🇰 Danish               | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇩🇪 German               | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇪🇸 Spanish              | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇫🇮 Finnish              | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇫🇷 French               | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇭🇺 Hungarian            | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇮🇩 Indonesian           | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇮🇹 Italian              | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇯🇵 Japanese             | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇰🇷 Korean               | ████████░░ 82% | 58/71     | 🔃 In Progress |
+| 🇳🇱 Dutch                | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇳🇴 Norwegian            | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇵🇭 Filipino             | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇵🇱 Polish               | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇵🇹 Portuguese           | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇧🇷 Brazilian Portuguese | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇷🇴 Romanian             | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇷🇺 Russian              | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇹🇭 Thai                 | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇹🇷 Turkish              | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇺🇦 Ukrainian            | ████████░░ 76% | 54/71     | 🔃 In Progress |
 <!-- AUTO-GENERATED-TABLE:END -->
 
 ### Translation Notice
 Translations are provided by AI for your benefit. There are bound to be some errors. If you would like to contribute, please reach out to me; I will happily replace AI-generated translations.
 
+## Translation Credits
+A hearty thank you to everyone who contributed to translations for Hacking Skill.\
+🇰🇷 Korean: [NEOGURI](https://steamcommunity.com/id/dyg8653)
+
 ## Support
 Come find me on discord! Be sure to grab the Project Zomboid Modding Role once you arrive.\
-[![Discord](https://raw.githubusercontent.com/Jusblazm/pz-archive/refs/heads/main/_imgs/discordinvite.png)](https://discord.gg/yqstRpuGXy)
+[![Discord](https://raw.githubusercontent.com/Jusblazm/pz-archive/refs/heads/main/_imgs/discordinvite.png)](https://discord.gg/gCqrVTBHSQ)
 
 A simple like and a favorite is more than enough, but if you would like to do more:\
 [![Ko-fi](https://i.imgur.com/vs8dr3R.png)](https://ko-fi.com/jusblazm)

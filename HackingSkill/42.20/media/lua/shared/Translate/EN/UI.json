@@ -5,6 +5,9 @@
     "UI_trait_MasterHacker_Description": "Experienced in hacking. +3 boost to Hacking skill.",
     "UI_trait_TinFoilHat": "Tin Foil Hat",
     "UI_trait_TinFoilHat_Description": "You don't trust computers. You can't gain Hacking XP beyond level 2.",
+    "UI_profession_SecuritySystemsTechnician": "Security Systems Technician",
+    "UI_profession_SecuritySystemsTechnician_Description": "You install and maintain alarm systems and electronic access controls. +1 Electricity and +1 Hacking.",
+
     "UI_HackingSkill_SiteDescription_HackingSkillCom": "A great place to get all your Hacking skill books.",
     "UI_HackingSkill_ItemDescription_BookHackingSet": "The complete collection of Hacking books.",
     "UI_HackingSkill_ItemDescription_BookHacking1": "Newbie? Don't worry, you've got this!",
