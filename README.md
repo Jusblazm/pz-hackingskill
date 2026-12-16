@@ -68,33 +68,33 @@ For Steam Workshop descriptions, you can replace "Hacking Skill" with `[url=http
 <!-- AUTO-GENERATED-TABLE:START -->
 | Language                | Progress      | Completed | Status        |
 |-------------------------|---------------|-----------|---------------|
-| 🇺🇸 English              | ██████████ 100% | 62/62     | ✅ Done      |
-| 🇦🇷 Argentina            | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🏴 Catalan             | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇹🇼 Traditional Chinese  | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇨🇳 Simplified Chinese   | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇨🇿 Czech                | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇩🇰 Danish               | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇩🇪 German               | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇪🇸 Spanish              | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇫🇮 Finnish              | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇫🇷 French               | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇭🇺 Hungarian            | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇮🇩 Indonesian           | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇮🇹 Italian              | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇯🇵 Japanese             | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇰🇷 Korean               | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇳🇱 Dutch                | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇳🇴 Norwegian            | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇵🇭 Filipino             | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇵🇱 Polish               | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇵🇹 Portuguese           | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇧🇷 Brazilian Portuguese | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇷🇴 Romanian             | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇷🇺 Russian              | █████████░ 87% | 54/62     | 🔃 In Progress |
-| 🇹🇭 Thai                 | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇹🇷 Turkish              | ██████░░░░ 61% | 38/62     | 🔃 In Progress |
-| 🇺🇦 Ukrainian            | █████████░ 87% | 54/62     | 🔃 In Progress |
+| 🇺🇸 English              | ██████████ 100% | 71/71     | ✅ Done      |
+| 🇦🇷 Argentina            | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🏴 Catalan             | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇹🇼 Traditional Chinese  | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇨🇳 Simplified Chinese   | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇨🇿 Czech                | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇩🇰 Danish               | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇩🇪 German               | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇪🇸 Spanish              | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇫🇮 Finnish              | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇫🇷 French               | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇭🇺 Hungarian            | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇮🇩 Indonesian           | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇮🇹 Italian              | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇯🇵 Japanese             | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇰🇷 Korean               | ████████░░ 82% | 58/71     | 🔃 In Progress |
+| 🇳🇱 Dutch                | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇳🇴 Norwegian            | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇵🇭 Filipino             | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇵🇱 Polish               | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇵🇹 Portuguese           | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇧🇷 Brazilian Portuguese | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇷🇴 Romanian             | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇷🇺 Russian              | ████████░░ 76% | 54/71     | 🔃 In Progress |
+| 🇹🇭 Thai                 | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇹🇷 Turkish              | █████░░░░░ 54% | 38/71     | 🔃 In Progress |
+| 🇺🇦 Ukrainian            | ████████░░ 76% | 54/71     | 🔃 In Progress |
 <!-- AUTO-GENERATED-TABLE:END -->
 
 ### Translation Notice
