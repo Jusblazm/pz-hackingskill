@@ -50,8 +50,8 @@ HackingSkill_API.isBlockedByTinFoilHatTrait(player) -> boolean
 ```
 
 ### Optional Support
-You don't need to declare this as a dependency.
-Wrap your calls to check if the skill is present, to keep compatibility for players without Hacking Skill:
+You don't need to declare Hacking Skill as a dependency.
+Wrap your API calls to check if Hacking Skill is present, to keep compatibility for players without the mod:
 ``` lua
  -- Safely grant 10 XP if Hacking Skill is installed.
 if HackingSkill_API and Perks.Hacking then
@@ -60,9 +60,9 @@ end
 ```
 
 ### Announce you support Hacking Skill!
-> This mod optionally supports the "Hacking Skill" mod. If Hacking Skill is installed, players can gain Hacking XP through relevant actions.
+> This mod includes optional support for Hacking Skill. When installed, players can earn Hacking XP through relevant actions. Hacking Skill is not required to use this mod.
 
-On steam you can replace "Hacking Skill" with `[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3539339798]Hacking Skill[/url]` to provide a quick link.
+For Steam Workshop descriptions, you can replace "Hacking Skill" with `[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3539339798]Hacking Skill[/url]` to provide a quick link.
 
 ## 🌐 Translation Progress
 <!-- AUTO-GENERATED-TABLE:START -->
@@ -99,6 +99,10 @@ On steam you can replace "Hacking Skill" with `[url=https://steamcommunity.com/s
 
 ### Translation Notice
 Translations are provided by AI for your benefit. There are bound to be some errors. If you would like to contribute, please reach out to me; I will happily replace AI-generated translations.
+
+## Translation Credits
+A hearty thank you to everyone who contributed to translations for Hacking Skill.\
+🇰🇷 Korean: [NEOGURI](https://steamcommunity.com/id/dyg8653)
 
 ## Support
 Come find me on discord! Be sure to grab the Project Zomboid Modding Role once you arrive.\

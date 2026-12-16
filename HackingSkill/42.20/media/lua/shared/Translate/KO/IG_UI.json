@@ -8,6 +8,6 @@
     "IGUI_HackingSkill_PlayerText_DisarmedAlarm": "경보 시스템을 성공적으로 해제했습니다",
     "IGUI_HackingSkill_PlayerText_MaybeDisarmed": "경보 시스템을 해제했을 수도 있습니다",
     "IGUI_HackingSkill_PlayerText_FailedDisarm": "이 경보 시스템은 해제할 수 없습니다",
-    "IGUI_HackingSkill_PlayerText_DoorUnlockSuccess": "전자 잠금장치를 성공적으로 우회했습니다",
-    "IGUI_HackingSkill_PlayerText_DoorUnlockFailed": "전자 잠금장치 해킹에 실패했습니다"
+    "IGUI_HackingSkill_PlayerText_DoorUnlockSuccess": "전자 잠금장치를 성공적으로 우회했습니다.",
+    "IGUI_HackingSkill_PlayerText_DoorUnlockFailed": "전자 잠금장치 해킹에 실패했다."
 }

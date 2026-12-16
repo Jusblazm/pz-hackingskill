@@ -9,5 +9,13 @@
     "IGUI_HackingSkill_PlayerText_MaybeDisarmed": "I might have disabled the alarm system",
     "IGUI_HackingSkill_PlayerText_FailedDisarm": "I can't disarm this alarm system",
     "IGUI_HackingSkill_PlayerText_DoorUnlockSuccess": "I successfully bypassed the electronic lock",
-    "IGUI_HackingSkill_PlayerText_DoorUnlockFailed": "I failed to hack the electronic lock"
+    "IGUI_HackingSkill_PlayerText_DoorUnlockFailed": "I failed to hack the electronic lock",
+
+    "IGUI_BTF_Job_title_securitysystemstechnician": "Security Systems Technician",
+    "IGUI_BTF_Back_job_securitysystemstechnician": "You install alarms and keypads, and you know which shops still use the code you gave them.",
+    "IGUI_BTF_Job_task_HackingSkill_inspect_alarm_panels": "Inspect the alarm panels",
+    "IGUI_BTF_Job_task_HackingSkill_test_training_keypad": "Test the training keypad",
+    "IGUI_BTF_Job_task_HackingSkill_walk_security_route": "Walk the workplace security route",
+    "IGUI_BTF_Job_task_HackingSkill_check_door_sensors": "Check the entrance sensors",
+    "IGUI_BTF_Job_task_HackingSkill_log_security_faults": "Log security system faults"
 }
